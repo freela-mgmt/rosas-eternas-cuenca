@@ -1,0 +1,277 @@
+{
+  "creationMode": "segment-catalog",
+  "catalog_path": "catalog/segments/segment-recipes.json",
+  "schema_version": "1.0.0",
+  "catalog_sha256": "3d9ff700d9a512e0824efc8339fce162fdf08098d810a3f84d88a63ecd2877a0",
+  "segment": "floricultura",
+  "version": "v2",
+  "reason": "Direct WhatsApp inquiries; no verified production video or prices. Split hero and fast browsing suit available content.",
+  "cta": "https://wa.me/593987848674",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Hero / abertura",
+      "requirement": "required",
+      "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+      "purpose": "Criar hero de duas áreas para floricultura: à esquerda, oferta clara de buquês, arranjos e decoração floral, informação prática essencial e CTA “Encomendar flores”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+      "layout": "split-hero-direct-action",
+      "content_requirements": [
+        "proposta central confirmada",
+        "CTA com destino real",
+        "mídia adequada ao enquadramento e com origem/licença registrada"
+      ],
+      "composition_prompt": "Criar hero de duas áreas para floricultura: à esquerda, oferta clara de buquês, arranjos e decoração floral, informação prática essencial e CTA “Encomendar flores”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+      "motion": {
+        "pattern": "button-press",
+        "purpose": "Aplicar feedback de pressão nos botões (scale .",
+        "prompt": "Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem foto adequada: substituir a área visual por informações práticas verificadas, mantendo hierarquia e espaço.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Hero / abertura. Criar hero de duas áreas para floricultura: à esquerda, oferta clara de buquês, arranjos e decoração floral, informação prática essencial e CTA “Encomendar flores”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página. Movimento: Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem foto adequada: substituir a área visual por informações práticas verificadas, mantendo hierarquia e espaço.",
+      "order": 1,
+      "review_id": "floricultura/v2/hero",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "shopping",
+      "type": "shopping",
+      "title": "Catálogo de produtos",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Apresentar buquês, arranjos e decoração floral de floricultura com navegação por ocasiões, estilos e tamanhos. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Colocar busca/filtros úteis antes da lista e manter estado vazio compreensível.",
+      "layout": "searchable-offer-list",
+      "content_requirements": [
+        "catálogo real",
+        "nomes e características",
+        "preços/estoque somente quando confirmados",
+        "canal real de consulta ou compra"
+      ],
+      "composition_prompt": "Apresentar buquês, arranjos e decoração floral de floricultura com navegação por ocasiões, estilos e tamanhos. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Colocar busca/filtros úteis antes da lista e manter estado vazio compreensível.",
+      "motion": {
+        "pattern": "instant-filter-and-hover",
+        "purpose": "Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação.",
+        "prompt": "Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação. Apenas em ponteiro fino, imagem de card clicável pode ampliar até 1.02 em 240ms; manter foco visível.",
+        "tools": [
+          "CSS + estado do catálogo"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Filtros em uma coluna ou faixa acessível; cartões legíveis e nenhuma ação exclusiva de hover.",
+        "reduced_motion": "Sem zoom ou deslocamento; resultados e controles permanecem funcionais."
+      },
+      "fallback": "Sem catálogo estruturado: lista editorial curta de categorias confirmadas com consulta. Não simular estoque, reserva ou compra.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Catálogo de produtos. Apresentar buquês, arranjos e decoração floral de floricultura com navegação por ocasiões, estilos e tamanhos. Usar registros reais e cartões com imagem correspondente, informações de decisão e ação explícita. Colocar busca/filtros úteis antes da lista e manter estado vazio compreensível. Movimento: Resultados de busca/filtro devem mudar imediatamente, sem animação de entrada por digitação. Apenas em ponteiro fino, imagem de card clicável pode ampliar até 1.02 em 240ms; manter foco visível. Celular: Filtros em uma coluna ou faixa acessível; cartões legíveis e nenhuma ação exclusiva de hover. Movimento reduzido: Sem zoom ou deslocamento; resultados e controles permanecem funcionais. Alternativa: Sem catálogo estruturado: lista editorial curta de categorias confirmadas com consulta. Não simular estoque, reserva ou compra.",
+      "order": 2,
+      "review_id": "floricultura/v2/shopping",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "title": "Preços, planos ou pacotes",
+      "requirement": "conditional",
+      "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+      "purpose": "Mostrar os valores publicados de floricultura lado a lado, com inclusões comparáveis e condições próximas do preço. Ordenar por necessidade; não inventar selo de mais vendido ou desconto. No celular, empilhar as opções para facilitar comparação.",
+      "layout": "pricing-comparison-grid",
+      "content_requirements": [
+        "valores ou planos publicados e atuais",
+        "itens incluídos",
+        "condições e periodicidade"
+      ],
+      "composition_prompt": "Mostrar os valores publicados de floricultura lado a lado, com inclusões comparáveis e condições próximas do preço. Ordenar por necessidade; não inventar selo de mais vendido ou desconto. No celular, empilhar as opções para facilitar comparação.",
+      "motion": {
+        "pattern": "static-comparison",
+        "purpose": "Manter valores e inclusões estáticos.",
+        "prompt": "Manter valores e inclusões estáticos. Se existir opção real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no botão acionado.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem preços públicos atuais: omitir a seção de preços e reforçar a consulta do serviço/produto no contato; não fabricar valores.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Preços, planos ou pacotes. Mostrar os valores publicados de floricultura lado a lado, com inclusões comparáveis e condições próximas do preço. Ordenar por necessidade; não inventar selo de mais vendido ou desconto. No celular, empilhar as opções para facilitar comparação. Movimento: Manter valores e inclusões estáticos. Se existir opção real de periodicidade ou quantidade, atualizar os dados imediatamente; feedback curto apenas no botão acionado. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem preços públicos atuais: omitir a seção de preços e reforçar a consulta do serviço/produto no contato; não fabricar valores.",
+      "order": 3,
+      "review_id": "floricultura/v2/pricing",
+      "decision": "omit",
+      "reason": "No confirmed prices.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "delivery",
+      "type": "delivery",
+      "title": "Entrega e retirada",
+      "requirement": "conditional",
+      "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+      "purpose": "Apresentar entrega e retirada de floricultura com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a buquês, arranjos e decoração floral, sem inventar raio de atendimento, horário, frete ou prazo.",
+      "layout": "map-and-practical-information",
+      "content_requirements": [
+        "regiões atendidas",
+        "condições de entrega e retirada",
+        "custos e prazos apenas se confirmados"
+      ],
+      "composition_prompt": "Apresentar entrega e retirada de floricultura com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a buquês, arranjos e decoração floral, sem inventar raio de atendimento, horário, frete ou prazo.",
+      "motion": {
+        "pattern": "static-practical-information",
+        "purpose": "Manter mapa, endereço, área e condições estáticos e copiáveis.",
+        "prompt": "Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Entrega e retirada. Apresentar entrega e retirada de floricultura com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a buquês, arranjos e decoração floral, sem inventar raio de atendimento, horário, frete ou prazo. Movimento: Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+      "order": 4,
+      "review_id": "floricultura/v2/delivery",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "proof",
+      "type": "proof",
+      "title": "Provas de confiança",
+      "requirement": "conditional",
+      "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+      "purpose": "Apresentar somente provas verificáveis de floricultura: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação.",
+      "layout": "compact-proof-strip",
+      "content_requirements": [
+        "avaliações/depoimentos com fonte e autorização quando necessária",
+        "data e origem de números divulgados"
+      ],
+      "composition_prompt": "Apresentar somente provas verificáveis de floricultura: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação.",
+      "motion": {
+        "pattern": "static-proof",
+        "purpose": "Manter depoimentos e números parados para leitura; não animar contadores como prova de crescimento.",
+        "prompt": "Manter depoimentos e números parados para leitura; não animar contadores como prova de crescimento.",
+        "tools": [
+          "HTML estático"
+        ],
+        "parameters": {
+          "duration_ms": 240,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem prova pública confirmada: omitir, preservando espaço para fatos da oferta; nunca preencher com depoimentos fictícios.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Provas de confiança. Apresentar somente provas verificáveis de floricultura: avaliações com origem, depoimentos atribuídos ou credenciais reais. Não inventar nomes, estrelas, contadores, logotipos de clientes ou volume de atendimento. Mostrar a fonte e contexto perto da afirmação. Movimento: Manter depoimentos e números parados para leitura; não animar contadores como prova de crescimento. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem prova pública confirmada: omitir, preservando espaço para fatos da oferta; nunca preencher com depoimentos fictícios.",
+      "order": 5,
+      "review_id": "floricultura/v2/proof",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "title": "Perguntas frequentes",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Responder dúvidas práticas antes de encomendar flores em floricultura, principalmente sobre ocasiões, estilos e tamanhos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "layout": "native-accordion",
+      "content_requirements": [
+        "dúvidas pertinentes",
+        "respostas confirmadas sobre a operação"
+      ],
+      "composition_prompt": "Responder dúvidas práticas antes de encomendar flores em floricultura, principalmente sobre ocasiões, estilos e tamanhos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "motion": {
+        "pattern": "native-accordion",
+        "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+        "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Perguntas frequentes. Responder dúvidas práticas antes de encomendar flores em floricultura, principalmente sobre ocasiões, estilos e tamanhos. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta. Movimento: Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+      "order": 6,
+      "review_id": "floricultura/v2/faq",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contato e próximo passo",
+      "requirement": "required",
+      "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+      "purpose": "Encerrar o percurso de floricultura com o CTA “Encomendar flores”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "layout": "direct-contact-with-mobile-action",
+      "content_requirements": [
+        "canais comerciais publicados/validados",
+        "endereço e horários quando disponíveis",
+        "destino da ação principal"
+      ],
+      "composition_prompt": "Encerrar o percurso de floricultura com o CTA “Encomendar flores”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "motion": {
+        "pattern": "button-feedback-and-sticky-action",
+        "purpose": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area.",
+        "prompt": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+      "implementation_prompt": "Segmento: Floricultura. Seção: Contato e próximo passo. Encerrar o percurso de floricultura com o CTA “Encomendar flores”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+      "order": 7,
+      "review_id": "floricultura/v2/contact",
+      "decision": "adapt",
+      "reason": "Use verified preserved roses, glass domes, personalization and contact; stock labeled illustrative; no invented products or terms.",
+      "final_instructions": "Split hero with illustrative rose photograph. Editorial collection cards without stock, prices or checkout. Preserve confirmed contacts, static attributed Google rating, immediate native FAQ and location link. Add factual delivery-by-consultation text."
+    }
+  ]
+}

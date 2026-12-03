@@ -1,0 +1,18 @@
+{
+  "name": "@editorial/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 3040",
+    "build": "next build --webpack"
+  },
+  "dependencies": {
+    "@editorial/config-tailwind": "workspace:*",
+    "@editorial/core": "workspace:*",
+    "@editorial/design-system": "workspace:*",
+    "next": "16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.0.0"
+  }
+}

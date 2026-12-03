@@ -1,0 +1,28 @@
+{
+  "source_url": "https://unsplash.com/photos/selective-focus-photo-two-pink-roses-BMuM1BoMG2s",
+  "download_url": "https://images.unsplash.com/photo-1517209666778-f9c85dcf35b1?w=1800&q=90&fit=max",
+  "author": "Joanna Kosinska",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "retrieved_on": "2026-12-03",
+  "rights_status": "known-permitted",
+  "usage": "Illustrative rose photography, not client product imagery",
+  "assets": [
+    {
+      "path": "apps/web/public/media/roses.webp",
+      "sha256": "c1fcd68c967b59738d645649005f432acaa65cf41b64f84554de23787466c52d",
+      "dimensions": [
+        1400,
+        935
+      ]
+    },
+    {
+      "path": "apps/web/public/media/rose-detail.webp",
+      "sha256": "2652bc73496377bc1f59da255fbe1a0277e748ce6ae753d97ae79846245ec515",
+      "dimensions": [
+        800,
+        534
+      ]
+    }
+  ]
+}

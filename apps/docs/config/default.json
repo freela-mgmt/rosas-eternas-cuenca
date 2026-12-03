@@ -1,0 +1,15 @@
+{
+  "basePath": "/rosas-eternas-cuenca/docs",
+  "siteUrl": "https://freela-mgmt.github.io/rosas-eternas-cuenca/docs/",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "en-US"
+      }
+    }
+  }
+}

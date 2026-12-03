@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "Rosas Eternas Cuenca | Flores preservadas y detalles",
+    "description": "Flores preservadas y detalles personalizados en Cuenca. Descubre una forma especial de regalar y consulta las opciones por WhatsApp."
+  },
+  "name": "Rosas Eternas",
+  "place": "CUENCA, ECUADOR",
+  "preview": "Propuesta de sitio · Vista previa independiente",
+  "nav": [
+    {
+      "label": "Las flores",
+      "href": "#colecciones"
+    },
+    {
+      "label": "Entregas",
+      "href": "#entregas"
+    },
+    {
+      "label": "Preguntas",
+      "href": "#preguntas"
+    }
+  ],
+  "contactLabel": "Hablemos",
+  "skip": "Ir al contenido",
+  "hero": {
+    "eyebrow": "FLORES PRESERVADAS · DETALLES PERSONALIZADOS",
+    "lines": [
+      "Hay detalles",
+      "que se",
+      "quedan."
+    ],
+    "italic": "quedan.",
+    "body": "Flores para decirlo todo. Detalles personalizados para las personas que hacen especial tu vida. Desde Cuenca, con Rosas Eternas.",
+    "cta": "Encuentra tu detalle",
+    "secondary": "Explora las flores",
+    "foot": "Para regalar. Para recordar. Para ti.",
+    "image": "/media/roses.webp",
+    "alt": "Rosas rosadas, fotografía ilustrativa de inspiración floral",
+    "caption": "Inspiración floral · fotografía ilustrativa",
+    "stamp": [
+      "EL ARTE",
+      "DE REGALAR"
+    ],
+    "scroll": "01 / Un detalle con intención"
+  },
+  "shopping": {
+    "id": "colecciones",
+    "eyebrow": "ELIGE CÓMO DECIRLO",
+    "title": "Un pequeño gesto.",
+    "italic": "Mucho por sentir.",
+    "body": "Flores preservadas y detalles que puedes hacer tuyos. Conversemos sobre lo que tienes en mente.",
+    "label": "Consultar opciones",
+    "imageNote": "Fotografía ilustrativa. Consulta los diseños y la disponibilidad actuales.",
+    "cards": [
+      {
+        "number": "01",
+        "title": "Rosas preservadas",
+        "description": "La belleza de una rosa, en una forma distinta de regalar.",
+        "filter": "Preservadas",
+        "image": "/media/rose-detail.webp",
+        "alt": "Detalle ilustrativo de pétalos de rosas rosadas"
+      },
+      {
+        "number": "02",
+        "title": "Cúpulas de cristal",
+        "description": "Un detalle que enmarca lo que quieres expresar. Consulta las opciones.",
+        "filter": "Cúpulas",
+        "image": null,
+        "alt": ""
+      },
+      {
+        "number": "03",
+        "title": "A tu manera",
+        "description": "Cuéntanos a quién quieres sorprender y personaliza tu detalle.",
+        "filter": "Personalizados",
+        "image": null,
+        "alt": ""
+      }
+    ],
+    "filters": [
+      "Todos",
+      "Preservadas",
+      "Cúpulas",
+      "Personalizados"
+    ],
+    "filterLabel": "Explorar categorías",
+    "results": "categorías mostradas"
+  },
+  "delivery": {
+    "id": "entregas",
+    "eyebrow": "CERCA DE TI",
+    "title": "De Cuenca,",
+    "italic": "para alguien especial.",
+    "body": "Encuéntranos en el Centro Comercial El Vergel. También puedes consultar las opciones de entrega en Cuenca y los envíos disponibles.",
+    "address": "Alfonso Cordero 2-66 y Manuel J. Calle · Cuenca",
+    "cta": "Ver ubicación",
+    "note": "Confirma cobertura, costo y fecha de entrega al consultar.",
+    "link": "https://www.google.com/maps/search/?api=1&query=Rosas+Eternas+Cuenca&query_place_id=ChIJjyibJsgjzZERPOHIsJQrvcY",
+    "monogram": "RE",
+    "bottom": "CENTRO COMERCIAL EL VERGEL"
+  },
+  "proof": {
+    "eyebrow": "PALABRAS QUE NOS ACOMPAÑAN",
+    "rating": "4,9",
+    "scale": "/ 5",
+    "body": "Los detalles importan. La atención, también.",
+    "source": "93 reseñas en Google Maps · Consulta del 3 dic. 2026",
+    "cta": "Leer las reseñas"
+  },
+  "faq": {
+    "id": "preguntas",
+    "eyebrow": "ANTES DE ELEGIR",
+    "title": "Hablemos de",
+    "italic": "tu próximo detalle.",
+    "items": [
+      {
+        "q": "¿Qué puedo encontrar en Rosas Eternas?",
+        "a": "Flores preservadas y detalles personalizados. Consulta por WhatsApp los diseños y las opciones que están disponibles."
+      },
+      {
+        "q": "¿Puedo personalizar un detalle?",
+        "a": "Sí, la personalización forma parte de nuestra propuesta. Cuéntanos tu idea por WhatsApp para conocer las opciones."
+      },
+      {
+        "q": "¿Hacen entregas en Cuenca?",
+        "a": "Puedes consultar entregas en Cuenca y envíos. La cobertura, el costo y la fecha se confirman directamente al hacer tu consulta."
+      },
+      {
+        "q": "¿Dónde puedo encontrarlos?",
+        "a": "En el Centro Comercial El Vergel, Alfonso Cordero 2-66 y Manuel J. Calle, Cuenca. Escríbenos para confirmar el local antes de tu visita."
+      }
+    ]
+  },
+  "contact": {
+    "id": "contacto",
+    "eyebrow": "LO QUE SIENTES, EN UN DETALLE",
+    "title": "¿A quién quieres",
+    "italic": "sorprender?",
+    "body": "Cuéntanos tu idea. Te ayudamos a explorar las opciones.",
+    "cta": "Conversemos por WhatsApp",
+    "email": "veroboj@gmail.com",
+    "phone": "+593 98 784 8674",
+    "whatsapp": "https://wa.me/593987848674",
+    "instagram": "https://www.instagram.com/rosaseternascuenca/",
+    "instagramLabel": "Instagram",
+    "emailLabel": "Escríbenos por correo"
+  },
+  "footer": {
+    "line": "Flores preservadas & detalles personalizados",
+    "credit": "Imágenes ilustrativas: Joanna Kosinska / Unsplash. No representan el catálogo real.",
+    "copyright": "Rosas Eternas Cuenca",
+    "preview": "Propuesta independiente de diseño · Sin compra ni pago en línea."
+  }
+}

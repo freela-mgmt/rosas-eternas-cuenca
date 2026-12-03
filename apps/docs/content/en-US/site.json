@@ -1,0 +1,25 @@
+{
+  "title": "Rosas Eternas Cuenca \u2014 project documentation",
+  "sections": [
+    {
+      "title": "Scope and usage",
+      "body": "T0 static preview, Spanish locale. Recipe floricultura/v2. Public WhatsApp, email, Instagram and Maps links. No cart, checkout, backend, forms or payment collection."
+    },
+    {
+      "title": "Catalog and content",
+      "body": "design-assets/section-plan.json records the recipe snapshot, SHA-256 and per-section adaptations. JSON content is loaded at build time through ContentFactory and JsonCmsAdapter. Prices omitted because no verified prices exist. Images are licensed illustrative stock, never claimed as client products."
+    },
+    {
+      "title": "Configuration and ports",
+      "body": "ConfigManager: JSON or env selected by CONFIG_PROVIDER. Shift keys: infra.config.provider and infra.cms.provider=json; infra.cms.json.locale=es-EC. Web basePath=/rosas-eternas-cuenca; docs basePath=/rosas-eternas-cuenca/docs. Unknown keys fail the build. No runtime APIs."
+    },
+    {
+      "title": "Motion and accessibility",
+      "body": "Native FAQ, instant category filters with live result status, visible focus, reduced motion, finite 240ms decorative image reveal, pointer-only press feedback. All content is present in the static HTML."
+    },
+    {
+      "title": "Verification and release",
+      "body": "Build web/docs and review mobile, desktop, filter, FAQ, links and reduced motion. Lighthouse compared with saved Nextar baseline. Automated tests, lint, coverage and Storybook disabled. GitHub Pages noindex preview under freela-mgmt; no Firebase deployment."
+    }
+  ]
+}

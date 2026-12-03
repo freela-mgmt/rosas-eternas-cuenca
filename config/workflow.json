@@ -1,0 +1,12 @@
+{
+  "creationMode": "segment-catalog",
+  "tooling": {
+    "storybook": false
+  },
+  "quality": {
+    "tests": false,
+    "lint": false,
+    "coverage": false,
+    "lighthouse": true
+  }
+}
