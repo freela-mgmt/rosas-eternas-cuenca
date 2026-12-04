@@ -15,3 +15,7 @@ Reviewed using review-animations and STANDARDS.md, with animate/choreograph for 
 Browser: desktop1440px and mobile390px, filter3→1→3, FAQ open, all lazy images decoded after scrolling, local Inter/Playfair fonts loaded, correct WhatsApp href, no horizontal overflow. Reduced-motion emulation: zero running animations. Hero text/CTA are SSR-visible and not sequenced behind image animation. Initial mobile composition compacted so the photographic focus appears earlier.
 
 No animated prices/counters, scroll hijacking or runtime backend. No tests/lint/coverage/Storybook suites enabled. Final live verification and Lighthouse follow the release record outside this public source tree.
+
+Additional768px viewport inspection found a4px horizontal spill from the rotated location frame. Its tilt is now desktop-only; the static frame remains on tablet/mobile. Recheck all four specified widths after rebuild.
+
+After rebuild,375/768/1024/1440px checks all confirmed no horizontal overflow.
