@@ -12,3 +12,7 @@ Applied emil-design-eng and ask-emil; animate/choreograph guide implementation. 
 | Filters / FAQ / rating | Functional reading | Instant filters/native details/static rating | Identical |
 
 No autoplay, video, 3D simulation, infinite bobbing, moving prices or scroll hijacking. Selected reference does not require video; therefore no video is substituted or omitted. All content visible in SSR. Stagger only decorative art, not keyboard-triggered UI.
+
+## Original media refresh — 2026-12-04
+
+Scope T0. Retain the rare hero settle using existing 650ms ease-out and static visible content. Native touch scrolling/snap; pointer buttons use browser-managed smooth scroll, keyboard/reduced motion move immediately. No autoplay or loops. Five user-started 15-second silent visual previews include descriptions and full source links; pause offscreen/competing players. Existing hover 240ms, press100ms/release160ms; no new library.

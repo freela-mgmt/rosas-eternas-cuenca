@@ -1,9 +1,13 @@
 {
-  "title": "Rosas Eternas Cuenca \u2014 project documentation",
+  "title": "Rosas Eternas Cuenca — project documentation",
   "sections": [
     {
-      "title": "Layered botanical redesign \u2014 December4,2026",
-      "body": "Reused dribbble-24947930-flower-shop from the local art-direction library. Hero now has three asymmetrical areas, transparent photographic cutout, layered display letters and an actual source-backed rating. Preserved catalog floricultura/v2 content sequence with pricing omitted. UI/UX Pro Max selections adopted: exact green/pink palette, Inter headings, Playfair Display body, organic forms24px and natural shadows. Local licensed stock photographs replace coded SVG product placeholders; Cansu Hang\u00fcl glass-dome and Irene \u00c4sthetik roses are illustrative, not inventory. No video is required by the static reference. Fonts are local with OFL licenses. Controls remain instant and keyboard accessible; finite first-visit image/letter animation respects reduced motion. Decorative location-frame tilt is desktop-only after tablet viewport inspection found a4px horizontal spill. Measured contrast correction: route-link text uses the existing foreground token instead of primary on muted surface (the previous pairing measured4.33:1 at12px)."
+      "title": "Original Instagram media — December 4, 2026",
+      "body": "T0 rebuild using floricultura/v2 and Botânica em camadas. Downloaded/decoded 24 original posted images, five real MP4 Reels and five separate posters after inspecting 36 posts on three structured Firecrawl pages. Hero, categories and delivery now use actual brand photos. Ten-photo and five-video rails use native scroll/snap, 48px controls and immediate keyboard navigation. Videos are labelled 15-second silent visual excerpts with descriptions and full original links. No autoplay; pause offscreen and pause competing players. Local sources retain full originals. Provenance: design-assets/instagram-media-manifest.json. [TBD - license]: social-media republication rights were not independently established; independent preview attribution and owner-authorization notice are displayed."
+    },
+    {
+      "title": "Layered botanical redesign — December4,2026",
+      "body": "Historical first botanical version used licensed stock and an image cutout. The original-media refresh replaces those page references with actual brand photographs, preserving the binding green/pink palette, Inter headings, Playfair Display body and saved composition."
     },
     {
       "title": "Scope and usage",
@@ -11,7 +15,7 @@
     },
     {
       "title": "Catalog and content",
-      "body": "design-assets/section-plan.json records the recipe snapshot, SHA-256 and per-section adaptations. JSON content is loaded at build time through ContentFactory and JsonCmsAdapter. Prices omitted because no verified prices exist. Images are licensed illustrative stock, never claimed as client products."
+      "body": "Build-time CMS JSON via ContentFactory/JsonCmsAdapter. Original photos/captions ground the categories and galleries. Full WhatsApp catalogue publication is required; public landing redirects to login and authenticated access is pending. No prices or complete import are claimed. Current gallery is a selection of Instagram posts."
     },
     {
       "title": "Configuration and ports",

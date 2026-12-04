@@ -27,3 +27,7 @@ Photographic composition comes from the explicitly selected saved reference; its
 Local font weights, exact spacing and focal crop are implementation details completed where the tool did not specify them. UI/UX Pro Max supports light/dark for this style; inverse dark hero uses its existing foreground token, with its background/white tokens for text. No unrecorded palette choice.
 
 Measured accessibility correction: delivery route link in primary#15803D on muted#E8F0F1 measured4.33:1 at12px. It now uses the existing foreground#14532D token on that surface. Palette values remain unchanged; only the text role is corrected.
+
+## Original media refresh — 2026-12-04
+
+Reran the same query: florist preserved flowers layered composition. Returned exact values match the adopted system; all tokens/fonts retained. New media controls use existing tokens. Original brand photo frame replaces the stock cutout without altering the photographed product.

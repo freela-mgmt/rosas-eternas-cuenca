@@ -12,12 +12,16 @@
       "href": "#colecciones"
     },
     {
-      "label": "Entregas",
-      "href": "#entregas"
+      "label": "Momentos",
+      "href": "#momentos"
     },
     {
-      "label": "Preguntas",
-      "href": "#preguntas"
+      "label": "Videos",
+      "href": "#videos"
+    },
+    {
+      "label": "Visítanos",
+      "href": "#entregas"
     }
   ],
   "contactLabel": "Hablemos",
@@ -29,13 +33,13 @@
       "que se quedan."
     ],
     "italic": "quedan.",
-    "body": "Flores preservadas y detalles personalizados para decir lo que sientes. Encuentra tu inspiración y conversemos desde Cuenca.",
+    "body": "Rosas preservadas, cúpulas y detalles personalizados. Descubre las creaciones de Rosas Eternas Cuenca y encuentra una forma de decir lo que sientes.",
     "cta": "Encuentra tu detalle",
-    "secondary": "Explora las flores",
+    "secondary": "Descubre las creaciones",
     "foot": "Para regalar. Para recordar. Para ti.",
-    "image": "/media/bouquet-cutout.webp",
-    "alt": "Recorte ilustrativo de un ramo de rosas rosadas",
-    "caption": "Fotografía ilustrativa · no representa el catálogo real",
+    "image": "/media/instagram/Dfk-U-Hm52V-2-960.webp",
+    "alt": "Rosa roja preservada dentro de una cúpula de cristal, fotografiada por Rosas Eternas Cuenca",
+    "caption": "Rosa preservada en cúpula · Foto de @rosaseternascuenca",
     "stamp": [
       "FLORES",
       "& EMOCIONES"
@@ -48,40 +52,40 @@
     "rightAction": "Conoce las opciones",
     "bottomLabel": "01 / DESCUBRE",
     "bottomTitle": "Cada detalle cuenta una historia.",
-    "bottomBody": "Elige lo que quieres expresar. Las opciones y la disponibilidad las conversamos contigo."
+    "bottomBody": "Conoce las piezas y sus detalles en las fotografías de nuestra colección. Conversemos sobre colores, opciones y disponibilidad."
   },
   "shopping": {
     "id": "colecciones",
     "eyebrow": "ELIGE CÓMO DECIRLO",
     "title": "Un detalle para cada",
     "italic": "forma de sentir.",
-    "body": "Explora nuestra propuesta y cuéntanos lo que imaginas. Los diseños disponibles se confirman por WhatsApp.",
+    "body": "Desde una rosa en cúpula hasta un detalle para llevar contigo. Aquí empieza la búsqueda de ese regalo especial.",
     "label": "Explorar opciones",
-    "imageNote": "Fotografías de inspiración, no productos del catálogo. Consulta diseños, precios y disponibilidad actuales.",
+    "imageNote": "Fotografías publicadas por Rosas Eternas Cuenca en Instagram. Consulta diseños, colores, precios y disponibilidad actuales.",
     "cards": [
       {
         "number": "01",
         "title": "Rosas preservadas",
-        "description": "La belleza de una rosa, en una forma distinta de regalar.",
+        "description": "Tríos de rosas con follaje en base de pino y rosas en cajas de acrílico. Detalles para expresar lo que permanece.",
         "filter": "Preservadas",
-        "image": "/media/pink-bouquet.webp",
-        "alt": "Fotografía ilustrativa de un ramo de rosas rosadas"
+        "image": "/media/instagram/DfH-2DZm4z3-2-960.webp",
+        "alt": "Trío de rosas preservadas en tonos crema y rojo sobre una base de pino de Rosas Eternas Cuenca"
       },
       {
         "number": "02",
         "title": "Cúpulas de cristal",
-        "description": "Un detalle que enmarca lo que quieres expresar. Consulta las opciones.",
+        "description": "Rosas y girasoles preservados dentro de una cúpula. Una pieza para regalar y disfrutar a la vista.",
         "filter": "Cúpulas",
-        "image": "/media/glass-dome.webp",
-        "alt": "Fotografía ilustrativa de rosas blancas bajo una cúpula de cristal"
+        "image": "/media/instagram/Dfk-U-Hm52V-1-960.webp",
+        "alt": "Girasol preservado bajo una cúpula de cristal con base y follaje"
       },
       {
         "number": "03",
-        "title": "A tu manera",
-        "description": "Cuéntanos a quién quieres sorprender y personaliza tu detalle.",
+        "title": "Detalles a tu manera",
+        "description": "Cajas con rosas, llaveros y piezas decorativas. Cuéntanos para quién es el regalo y consulta las opciones.",
         "filter": "Personalizados",
-        "image": "/media/rose-arrangement.webp",
-        "alt": "Fotografía ilustrativa de rosas con pétalos blancos y bordes rosados"
+        "image": "/media/instagram/Dfk-U-Hm52V-3-960.webp",
+        "alt": "Rosa preservada turquesa en una caja negra de presentación"
       }
     ],
     "filters": [
@@ -105,9 +109,9 @@
     "link": "https://www.google.com/maps/search/?api=1&query=Rosas+Eternas+Cuenca&query_place_id=ChIJjyibJsgjzZERPOHIsJQrvcY",
     "monogram": "RE",
     "bottom": "CENTRO COMERCIAL EL VERGEL",
-    "image": "/media/rose-arrangement.webp",
-    "alt": "Detalle ilustrativo de pétalos y hojas de rosas",
-    "imageNote": "Imagen de inspiración floral",
+    "image": "/media/instagram/DfH-2DZm4z3-4-960.webp",
+    "alt": "Arreglos de Rosas Eternas Cuenca con rosas preservadas de distintos colores sobre bases de pino",
+    "imageNote": "Creaciones de Rosas Eternas Cuenca · Fotografía de su Instagram",
     "city": "CUENCA / ECUADOR",
     "intro": "02 / CONECTA"
   },
@@ -156,12 +160,186 @@
     "instagram": "https://www.instagram.com/rosaseternascuenca/",
     "instagramLabel": "Instagram",
     "emailLabel": "Escríbenos por correo",
-    "intro": "03 / CREA TU MOMENTO"
+    "intro": "EL PRÓXIMO DETALLE EMPIEZA CONTIGO"
   },
   "footer": {
     "line": "Flores preservadas & detalles personalizados",
-    "credit": "Imágenes ilustrativas: Irene Ästhetik / Pexels y Cansu Hangül / Unsplash. Recorte fotográfico preparado con IA; no representan productos reales del catálogo.",
+    "credit": "Fotografías y fragmentos visuales: @rosaseternascuenca, con enlace a las publicaciones originales. Uso en esta propuesta independiente sujeto a autorización de la marca.",
     "copyright": "Rosas Eternas Cuenca",
     "preview": "Propuesta independiente de diseño · Sin compra ni pago en línea."
+  },
+  "gallery": {
+    "id": "momentos",
+    "eyebrow": "FOTOGRAFÍAS DE NUESTRAS CREACIONES",
+    "title": "Los detalles, más de cerca.",
+    "body": "Mira las formas, los colores y las presentaciones. Cada fotografía viene de las publicaciones de Rosas Eternas Cuenca.",
+    "profile": "https://www.instagram.com/rosaseternascuenca/",
+    "profileLabel": "Explora nuestro Instagram",
+    "sourceLabel": "Ver publicación original",
+    "note": "Selección de publicaciones de la marca. Los diseños de temporada y su disponibilidad se confirman al consultar.",
+    "labels": {
+      "previous": "Ver anteriores",
+      "next": "Ver siguientes",
+      "of": "de",
+      "carousel": "carrusel"
+    },
+    "items": [
+      {
+        "title": "Girasol preservado en cúpula",
+        "image": "/media/instagram/Dfk-U-Hm52V-1-960.webp",
+        "smallImage": "/media/instagram/Dfk-U-Hm52V-1-480.webp",
+        "alt": "Girasol preservado dentro de una cúpula de cristal sobre una base verde",
+        "width": 896,
+        "height": 1063,
+        "source": "https://www.instagram.com/p/Dfk-U-Hm52V/"
+      },
+      {
+        "title": "Rosa preservada en cúpula",
+        "image": "/media/instagram/Dfk-U-Hm52V-2-960.webp",
+        "smallImage": "/media/instagram/Dfk-U-Hm52V-2-480.webp",
+        "alt": "Rosa roja preservada bajo una cúpula de cristal con base rosa",
+        "width": 896,
+        "height": 1063,
+        "source": "https://www.instagram.com/p/Dfk-U-Hm52V/"
+      },
+      {
+        "title": "Caja con rosa turquesa",
+        "image": "/media/instagram/Dfk-U-Hm52V-3-960.webp",
+        "smallImage": "/media/instagram/Dfk-U-Hm52V-3-480.webp",
+        "alt": "Caja negra abierta con una rosa preservada de color turquesa",
+        "width": 896,
+        "height": 1063,
+        "source": "https://www.instagram.com/p/Dfk-U-Hm52V/"
+      },
+      {
+        "title": "Un detalle para llevar contigo",
+        "image": "/media/instagram/Dfk-U-Hm52V-4-960.webp",
+        "smallImage": "/media/instagram/Dfk-U-Hm52V-4-480.webp",
+        "alt": "Llavero de rosa preservada con pompón rosa dentro de una caja de regalo",
+        "width": 896,
+        "height": 1063,
+        "source": "https://www.instagram.com/p/Dfk-U-Hm52V/"
+      },
+      {
+        "title": "Cuadro decorativo con Hotwheels",
+        "image": "/media/instagram/Dfk-U-Hm52V-5-960.webp",
+        "smallImage": "/media/instagram/Dfk-U-Hm52V-5-480.webp",
+        "alt": "Cuadro decorativo de colección con un vehículo Hotwheels y presentación Honda",
+        "width": 896,
+        "height": 1063,
+        "source": "https://www.instagram.com/p/Dfk-U-Hm52V/"
+      },
+      {
+        "title": "Trío de rosas · tonos turquesa",
+        "image": "/media/instagram/DfH-2DZm4z3-1-960.webp",
+        "smallImage": "/media/instagram/DfH-2DZm4z3-1-480.webp",
+        "alt": "Tres rosas turquesa con follaje en una base rectangular de pino natural",
+        "width": 1024,
+        "height": 1024,
+        "source": "https://www.instagram.com/p/DfH-2DZm4z3/"
+      },
+      {
+        "title": "Trío de rosas · tonos cálidos",
+        "image": "/media/instagram/DfH-2DZm4z3-2-960.webp",
+        "smallImage": "/media/instagram/DfH-2DZm4z3-2-480.webp",
+        "alt": "Arreglo de tres rosas crema y roja con follaje y tarjeta de Rosas Eternas",
+        "width": 1024,
+        "height": 1024,
+        "source": "https://www.instagram.com/p/DfH-2DZm4z3/"
+      },
+      {
+        "title": "Trío de rosas · tonos violeta",
+        "image": "/media/instagram/DfH-2DZm4z3-3-960.webp",
+        "smallImage": "/media/instagram/DfH-2DZm4z3-3-480.webp",
+        "alt": "Tres rosas violetas preservadas en una base de pino con follaje",
+        "width": 1024,
+        "height": 1024,
+        "source": "https://www.instagram.com/p/DfH-2DZm4z3/"
+      },
+      {
+        "title": "Rosa en caja de acrílico",
+        "image": "/media/instagram/DfH-2DZm4z3-6-960.webp",
+        "smallImage": "/media/instagram/DfH-2DZm4z3-6-480.webp",
+        "alt": "Rosa rosa preservada en una caja transparente sobre base de pino natural",
+        "width": 1024,
+        "height": 1024,
+        "source": "https://www.instagram.com/p/DfH-2DZm4z3/"
+      },
+      {
+        "title": "Colores para una historia",
+        "image": "/media/instagram/DfH-2DZm4z3-8-960.webp",
+        "smallImage": "/media/instagram/DfH-2DZm4z3-8-480.webp",
+        "alt": "Rosas preservadas de varios colores en cajas transparentes con bases de madera",
+        "width": 1024,
+        "height": 1024,
+        "source": "https://www.instagram.com/p/DfH-2DZm4z3/"
+      }
+    ]
+  },
+  "videos": {
+    "id": "videos",
+    "eyebrow": "TAMBIÉN HAY HISTORIAS EN MOVIMIENTO",
+    "title": "Un vistazo a nuestro mundo.",
+    "body": "Pequeños fragmentos de las publicaciones de la marca. Reproduce cada vista previa o abre el video original para ver y escuchar la historia completa.",
+    "formatLabel": "Vista previa · 15 s · sin audio",
+    "originalLabel": "Ver video completo en Instagram",
+    "labels": {
+      "previous": "Ver anteriores",
+      "next": "Ver siguientes",
+      "of": "de",
+      "carousel": "carrusel"
+    },
+    "items": [
+      {
+        "id": "reel-DgP-Wgcg-gk",
+        "title": "Una rosa, bajo cristal",
+        "description": "Acércate a las cúpulas y a los detalles de las rosas preservadas que presenta la marca.",
+        "video": "/media/instagram/DgP-Wgcg-gk-preview.mp4",
+        "poster": "/media/instagram/DgP-Wgcg-gk-poster-480.webp",
+        "width": 480,
+        "height": 854,
+        "source": "https://www.instagram.com/p/DgP-Wgcg-gk/"
+      },
+      {
+        "id": "reel-DfznqneA9xa",
+        "title": "La historia detrás de una rosa",
+        "description": "La marca presenta sus flores preservadas y explica qué las hace diferentes.",
+        "video": "/media/instagram/DfznqneA9xa-preview.mp4",
+        "poster": "/media/instagram/DfznqneA9xa-poster-480.webp",
+        "width": 480,
+        "height": 854,
+        "source": "https://www.instagram.com/p/DfznqneA9xa/"
+      },
+      {
+        "id": "reel-DekqcXXBdqM",
+        "title": "Una historia que empieza en Cuenca",
+        "description": "Conoce a través de sus imágenes la historia que comparte Rosas Eternas Cuenca.",
+        "video": "/media/instagram/DekqcXXBdqM-preview.mp4",
+        "poster": "/media/instagram/DekqcXXBdqM-poster-480.webp",
+        "width": 480,
+        "height": 854,
+        "source": "https://www.instagram.com/p/DekqcXXBdqM/"
+      },
+      {
+        "id": "reel-Dgde5SoguV_",
+        "title": "Regalar con intención",
+        "description": "Una mirada a los detalles que la marca propone para expresar cariño.",
+        "video": "/media/instagram/Dgde5SoguV_-preview.mp4",
+        "poster": "/media/instagram/Dgde5SoguV_-poster-480.webp",
+        "width": 480,
+        "height": 854,
+        "source": "https://www.instagram.com/p/Dgde5SoguV_/"
+      },
+      {
+        "id": "reel-DgX9OIMAqjE",
+        "title": "Cuidar lo que quieres conservar",
+        "description": "La marca comparte una presentación sobre el cuidado de sus flores preservadas.",
+        "video": "/media/instagram/DgX9OIMAqjE-preview.mp4",
+        "poster": "/media/instagram/DgX9OIMAqjE-poster-480.webp",
+        "width": 480,
+        "height": 854,
+        "source": "https://www.instagram.com/p/DgX9OIMAqjE/"
+      }
+    ]
   }
 }

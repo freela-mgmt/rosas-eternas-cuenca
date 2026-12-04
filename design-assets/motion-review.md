@@ -1,21 +1,14 @@
-# Motion and composition review — layered botanical redesign
+# Original-media motion review
 
-Reviewed using review-animations and STANDARDS.md, with animate/choreograph for the finite first-visit sequence. Reference image demonstrates layout, not an animation implementation.
-
-| Before / candidate | After / decision | Why |
+| Before | After | Why |
 | --- | --- | --- |
-| Prior flat split hero | Photographic alpha cutout, six decorative type planes and framing | Depth exists in the static composition, independently of motion |
-| Potential endlessly floating flowers | Finite650ms cutout entry,360ms letters with40ms stagger | Rare first-view explanation; no perpetual distraction |
-| SVG dome and flower product stand-ins | Licensed photographic categories including real glass dome | Follows explicit media rule; not a motion trick |
-| Native FAQ / category filters | Remain instant | Keyboard, repeated consultation and reading need immediate access |
-| Generic press response |100ms press,160ms release; focus-visible excludes scale | Deliberate pointer feedback, not keyboard movement |
-| All-device hover | Fine-pointer hover only and reduced-motion suppression | Avoid sticky hover on touch |
-| Small secondary green text on dark background | Use existing light border/surface text token for small labels | Contrast correction without introducing a new palette |
+| Hero photograph enters from opacity 0 | Original photograph stays at opacity 1 while retaining the finite transform settle | Own product remains visible from first paint |
+| Mobile hero minimum 3.25rem produces a third title line | Theme minimum 2.65rem; desktop clamp preserved | Keeps the real photograph closer to the first mobile viewport without changing selected fonts/colors |
+| Stock category pictures and no social-media exploration | Corresponding brand photos, native manual photo/video rails | Makes the business work inspectable without artificial decorative motion |
+| Multiple videos could compete | Native user-started controls; pause competing/offscreen players | Playback remains under visitor control |
 
-Browser: desktop1440px and mobile390px, filter3→1→3, FAQ open, all lazy images decoded after scrolling, local Inter/Playfair fonts loaded, correct WhatsApp href, no horizontal overflow. Reduced-motion emulation: zero running animations. Hero text/CTA are SSR-visible and not sequenced behind image animation. Initial mobile composition compacted so the photographic focus appears earlier.
+## Verdict
 
-No animated prices/counters, scroll hijacking or runtime backend. No tests/lint/coverage/Storybook suites enabled. Final live verification and Lighthouse follow the release record outside this public source tree.
+Approve. Final rebuilt viewport confirmation passed; the mobile hero uses 42.4px type, the photograph is visible within the first screen, and no desktop/mobile horizontal overflow was observed. Direct Chromium inspection at 375/768/1024/1440 found no horizontal overflow. All 16 image uses decoded successfully. Pointer rail movement and immediate arrow-key navigation were observed. Two video files played at 480px/15s; selecting the second paused the first; leaving the video section paused playback. No page errors or failed requests. Reduced motion produced zero running animations and hero opacity 1. The files are clearly labelled silent visual excerpts, with text descriptions and full original source links.
 
-Additional768px viewport inspection found a4px horizontal spill from the rotated location frame. Its tilt is now desktop-only; the static frame remains on tablet/mobile. Recheck all four specified widths after rebuild.
-
-After rebuild,375/768/1024/1440px checks all confirmed no horizontal overflow.
+Only transform/opacity enter; existing native gesture/scroll behavior stays interruptible. No auto-advance, loops, animated prices/FAQ, or new motion library. Build/export passed. Tests, lint, coverage and Storybook remain disabled. Final docs/build and published Lighthouse are recorded in the research handoff. Evidence: research/rosas-eternas-cuenca/sources/real-media-browser-review.txt.

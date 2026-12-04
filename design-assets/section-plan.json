@@ -63,7 +63,8 @@
       "media_files": [
         "/media/bouquet-cutout.webp"
       ],
-      "implementation_notes": "Apply exact selected UI/UX Pro Max palette and Inter/Playfair Display tokens. Stock images remain illustrative. No SVG product drawings; prices omitted. Hero adapted to explicit three-area reference with photo/type layering."
+      "implementation_notes": "Apply exact selected UI/UX Pro Max palette and Inter/Playfair Display tokens. Stock images remain illustrative. No SVG product drawings; prices omitted. Hero adapted to explicit three-area reference with photo/type layering.",
+      "final_composition": "Keep the selected botanical composition and binding tokens. Original brand red-rose-dome photo in an organic photographic frame, decorative letters behind/along the frame. No AI cutout or stock."
     },
     {
       "id": "shopping",
@@ -101,7 +102,7 @@
       "order": 2,
       "review_id": "floricultura/v2/shopping",
       "decision": "adapt",
-      "reason": "Apply the user-selected layered art direction while preserving verified content and section purpose.",
+      "reason": "Three verified categories with corresponding original brand photographs; required full WhatsApp catalogue import awaits authenticated access.",
       "art_direction_rule": {
         "origin": "adapted-from-reference",
         "composition_prompt": "Apresentar itens/categorias confirmados com imagens correspondentes e recortes limpos; não preencher cards com símbolos. Alternar blocos de imagem e texto dentro de um ritmo comum. Preço, disponibilidade e ações somente com dados reais; filtros respondem imediatamente.",
@@ -159,7 +160,7 @@
       "order": 3,
       "review_id": "floricultura/v2/pricing",
       "decision": "omit",
-      "reason": "No verified prices.",
+      "reason": "No verified prices collected yet. Include published product prices after WhatsApp catalogue access.",
       "art_direction_rule": {
         "origin": "adapted-from-reference",
         "composition_prompt": "Manter valores, inclusões e condições legíveis e comparáveis. Aplicar tokens do sistema, molduras discretas e hierarquia consistente; não usar recortes sobre números nem inventar valores para completar a composição.",
@@ -395,6 +396,28 @@
         "/media/bouquet-cutout.webp"
       ],
       "implementation_notes": "Apply exact selected UI/UX Pro Max palette and Inter/Playfair Display tokens. Stock images remain illustrative. No SVG product drawings; prices omitted. Hero adapted to explicit three-area reference with photo/type layering."
+    },
+    {
+      "type": "gallery",
+      "decision": "include",
+      "origin": "user-request-20261204",
+      "reason": "Ten actual product photographs with original post links. Native manual scroll/snap, buttons and keyboard access."
+    },
+    {
+      "type": "videos",
+      "decision": "include",
+      "origin": "user-request-20261204",
+      "reason": "Five downloaded Reels; labelled 15-second silent visual excerpts and full original links; controls, no autoplay, pause offscreen/competing players."
+    },
+    {
+      "type": "whatsapp-product-catalog",
+      "decision": "pending",
+      "requirement": "required",
+      "origin": "user-request-20261204",
+      "reason": "Read-only catalogue import requires successful user QR login."
     }
-  ]
+  ],
+  "media_refresh": "2026-12-04: 24 posted images and 5 videos downloaded; 10-photo and 5-video galleries.",
+  "scope_tier": "T0",
+  "catalog_publication_required": true
 }
