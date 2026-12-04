@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "artDirectionId": "dribbble-24947930-flower-shop",
+  "origin": "reused",
+  "library_path": "catalog/art-directions/dribbble-24947930-flower-shop.json",
+  "library_sha256": "8beb4247732c36325f9c5c06704aa95de73f510e926406e0fc4ba5e323e71c52",
+  "selected_on": "2026-12-04",
+  "references": [
+    {
+      "type": "url",
+      "original_url": "https://dribbble.com/shots/24947930-Flower-Shop-Landing-Page-Design",
+      "canonical_url": "https://dribbble.com/shots/24947930",
+      "image_path": "catalog/art-directions/references/dribbble-24947930-flower-shop/reference.jpg",
+      "image_sha256": "53c1f85a0e7b4733576a18a0ee060d244a90de9b429c2e73aad3867b8015df36",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "image_source_url": "https://cdn.dribbble.com/userupload/16838688/file/original-b83bd9c8e2eaf241c2dfa8a52a976cdc.jpg?resize=1600x1200&vertical=center",
+      "title": "Flower Shop Landing Page Design",
+      "author": "Rasel Mahmud Shakil",
+      "inspection_method": "Firecrawl page collection and Playwright verification of the actual main shot, followed by visual inspection of the downloaded image.",
+      "coverage": "Static main shot: hero and beginning of the following section. No full website or animation observed.",
+      "limitations": [
+        "Related thumbnails returned by page extraction are not the main reference. The main shot was verified in the browser.",
+        "Saved for local reference and analysis; not a licensed asset bundle for client publication."
+      ]
+    }
+  ],
+  "rules_snapshot": {
+    "art_direction_prompt": "Criar uma apresentação com imagens reais recortadas, composição assimétrica e profundidade por sobreposição. Dar protagonismo a um elemento fotográfico dominante, usando camadas de imagem, moldura e tipografia decorativa sem prejudicar a leitura. Fazer a composição se conectar à seção seguinte por continuidade de formas, proporções e recortes secundários. Aplicar exclusivamente as cores, tipografia e demais valores definidos pelo UI/UX Pro Max para o negócio atual; a referência fornece os requisitos estruturais, sem impor seus valores cromáticos ou famílias tipográficas. Usar conteúdo confirmado e adaptar o tema das imagens à empresa. Não substituir fotografia por desenhos em código.",
+    "global_rules": [
+      "Usar proporções assimétricas e um foco visual principal por seção; evitar transformar toda a página em uma grade de cartões idênticos.",
+      "Construir profundidade com arquivos fotográficos recortados e sobreposições contidas. Molduras e fundos podem ser CSS; flores, produtos e cenas não podem ser desenhos SVG/CSS/canvas.",
+      "Integrar fundo e recortes para que as imagens façam parte do layout, com contraste e área de leitura preservados.",
+      "Usar papéis semânticos da paleta e tokens tipográficos retornados pelo UI/UX Pro Max; não transportar automaticamente o verde/verde-lima ou fontes aparentes da referência.",
+      "Manter conteúdo funcional, CTA e informação de decisão acessíveis independentemente das camadas decorativas.",
+      "Regras de outras seções são adaptações propostas desta direção; não afirmar que foram extraídas de uma página inteira não inspecionada."
+    ],
+    "section_rules": {
+      "hero": {
+        "origin": "observed-reference",
+        "composition_prompt": "No desktop, compor três áreas com proporções diferentes: título/CTA em uma lateral, recorte fotográfico vertical dominante no centro e informação complementar verificada na outra lateral. Sobrepor parte da imagem a moldura vertical arredondada e a tipografia decorativa; a mensagem e CTA permanecem livres. Se faltar conteúdo real para o painel complementar, redistribuir o espaço sem inventar prova social.",
+        "mobile": "Reordenar título/CTA, foco fotográfico e complemento em sequência vertical. Reduzir recortes secundários e sobreposição decorativa; manter legibilidade e foco da imagem."
+      },
+      "collections": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Criar uma exploração por categorias reais com hierarquia de tamanhos, mídia recortada e espaço livre. Variar a proporção dos blocos sem perder alinhamento de títulos e ações; usar molduras somente onde ajudem a organizar.",
+        "mobile": "Empilhar categorias ou permitir rolagem manual quando justificada; títulos e ações ficam visíveis sem hover."
+      },
+      "shopping": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Apresentar itens/categorias confirmados com imagens correspondentes e recortes limpos; não preencher cards com símbolos. Alternar blocos de imagem e texto dentro de um ritmo comum. Preço, disponibilidade e ações somente com dados reais; filtros respondem imediatamente.",
+        "mobile": "Organizar uma ou duas colunas conforme o conteúdo, preservando leitura. Não exigir sobreposição nem movimento para entender ou consultar um item."
+      },
+      "services": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Usar um bloco fotográfico contextual dominante e descrições curtas dos serviços reais, intercalando a posição da mídia entre seções. Reutilizar acabamento e molduras da direção sem desenhar a oferta.",
+        "mobile": "Empilhar mídia, título, descrição e ação com ordem lógica; remover sobreposição que prejudique o texto."
+      },
+      "pricing": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Manter valores, inclusões e condições legíveis e comparáveis. Aplicar tokens do sistema, molduras discretas e hierarquia consistente; não usar recortes sobre números nem inventar valores para completar a composição.",
+        "mobile": "Empilhar ou usar a apresentação manual prevista no catálogo, sem esconder condições essenciais."
+      },
+      "delivery": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Apresentar região/endereço e condições confirmadas em bloco de leitura estático. Usar fotografia contextual licenciada somente se houver necessidade visual; recortes não devem ser confundidos com imagens da sede ou produtos reais.",
+        "mobile": "Priorizar localização, condições e ação de rota/consulta; decoração secundária pode ser reduzida."
+      },
+      "proof": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Aplicar moldura arredondada e contraste por função aos dados ou depoimentos confirmados, preservando fonte e contexto. Não transportar avatares, estrelas, métricas ou nomes do mockup. Fotos de pessoas só quando autorizadas e atribuíveis.",
+        "mobile": "Manter dados estáticos e leitura completa; navegação de depoimentos apenas se prevista no plano, sem autoplay presumido."
+      },
+      "about": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Combinar texto factual com fotografia ampla e um recorte secundário pertinente, com sobreposição moderada nas margens e leitura livre. Não inventar história, equipe ou imagens reais de instalações.",
+        "mobile": "Apresentar texto e mídia em sequência, preservando a relação visual sem impor miniatura da composição desktop."
+      },
+      "gallery": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Distribuir imagens reais autorizadas em formatos complementares, com respiro e legendas. Preservar contexto e autoria; banco de imagem não pode servir como portfólio de trabalho da empresa.",
+        "mobile": "Empilhar ou usar navegação manual prevista pelo catálogo, respeitando assunto e recortes de cada imagem."
+      },
+      "process": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Explicar somente etapas reais com hierarquia tipográfica e separadores do sistema. Mídia contextual pode acompanhar, mas não interromper a sequência nem inventar procedimentos.",
+        "mobile": "Manter a ordem de leitura, sem exigir animação ou rolagem lateral para encontrar a próxima etapa."
+      },
+      "faq": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Usar tipografia, espaçamento e separadores do sistema para continuidade visual. FAQ permanece uma superfície de leitura com abertura imediata; não forçar flores, fotos ou sobreposição em cada pergunta.",
+        "mobile": "Manter perguntas legíveis, alvos de toque adequados e respostas completas."
+      },
+      "contact": {
+        "origin": "adapted-from-reference",
+        "composition_prompt": "Concluir com um CTA dominante, canais reais e espaço livre. Um recorte fotográfico secundário pode conectar visualmente a seção anterior, sem substituir telefone, endereço ou ação por decoração.",
+        "mobile": "Priorizar ação e canais; posicionar mídia depois do conteúdo se necessário, sem cobrir rodapé ou ação."
+      }
+    },
+    "default_section_rule": {
+      "origin": "adapted-from-reference",
+      "composition_prompt": "Preservar o propósito funcional da seção e usar as regras globais e os tokens selecionados. Escolher um foco principal, hierarquia clara e mídia pertinente quando necessária; adicionar sobreposição apenas onde não comprometa leitura e ação. Registrar a adaptação, sem alegar uma regra específica observada na referência.",
+      "mobile": "Reorganizar em sequência lógica, manter informações e ações acessíveis e reduzir decoração que conflite com o espaço."
+    },
+    "media_requirements": [
+      {
+        "role": "primary-cutout",
+        "type": "photo",
+        "requirements": "Arquivo fotográfico de alta resolução com assunto isolável, bordas limpas e transparência real em PNG/WebP. Produto/planta/objeto pertinente ao briefing; buscar banco online quando ausente.",
+        "source_policy": "Mídia própria/autorizada ou banco licenciado; stock identificado como ilustrativo."
+      },
+      {
+        "role": "secondary-cutout",
+        "type": "photo",
+        "requirements": "Recorte secundário para bordas e continuidade; deve complementar o principal, sem preencher por obrigação nem fingir produto real.",
+        "source_policy": "Mesma política de licenciamento e identificação do recorte principal."
+      }
+    ],
+    "motion_evidence": {
+      "observed": false,
+      "reason": "A referência inspecionada é uma imagem estática. Não comprova carrossel, animação, vídeo ou cena 3D.",
+      "application": "UI/UX Pro Max define os movimentos que retornar; Emil completa apenas lacunas. Não deduzir autoplay ou vídeo obrigatório desta referência."
+    },
+    "review_criteria": [
+      "Uma captura estática deve mostrar assimetria, protagonismo fotográfico e profundidade em camadas, sem depender de animações.",
+      "Conferir composição central, recortes e continuidade; não reproduzir somente as cores do mockup.",
+      "Comparar cada seção com a regra aplicada e os dados reais disponíveis.",
+      "Verificar valores do UI/UX Pro Max e registrar somente complementos/exceções permitidos.",
+      "Conferir nitidez/transparência das mídias, licenças, identificação de stock, legibilidade e organização móvel."
+    ]
+  },
+  "adaptations": [
+    "Keep existing verified Cuenca business content and direct inquiry scope.",
+    "Use UI/UX Pro Max selected colors/fonts, not the source image colors/fonts.",
+    "Render hero in three compositional areas and preserve the catalog v2 content journey, with pricing omitted for lack of verified values."
+  ]
+}

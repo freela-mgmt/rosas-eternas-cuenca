@@ -23,58 +23,65 @@
   "contactLabel": "Hablemos",
   "skip": "Ir al contenido",
   "hero": {
-    "eyebrow": "FLORES PRESERVADAS · DETALLES PERSONALIZADOS",
+    "eyebrow": "NATURALEZA QUE SE VUELVE UN DETALLE",
     "lines": [
       "Hay detalles",
-      "que se",
-      "quedan."
+      "que se quedan."
     ],
     "italic": "quedan.",
-    "body": "Flores para decirlo todo. Detalles personalizados para las personas que hacen especial tu vida. Desde Cuenca, con Rosas Eternas.",
+    "body": "Flores preservadas y detalles personalizados para decir lo que sientes. Encuentra tu inspiración y conversemos desde Cuenca.",
     "cta": "Encuentra tu detalle",
     "secondary": "Explora las flores",
     "foot": "Para regalar. Para recordar. Para ti.",
-    "image": "/media/roses.webp",
-    "alt": "Rosas rosadas, fotografía ilustrativa de inspiración floral",
-    "caption": "Inspiración floral · fotografía ilustrativa",
+    "image": "/media/bouquet-cutout.webp",
+    "alt": "Recorte ilustrativo de un ramo de rosas rosadas",
+    "caption": "Fotografía ilustrativa · no representa el catálogo real",
     "stamp": [
-      "EL ARTE",
-      "DE REGALAR"
+      "FLORES",
+      "& EMOCIONES"
     ],
-    "scroll": "01 / Un detalle con intención"
+    "scroll": "01 / Un detalle con intención",
+    "decorativeWord": "FLORES",
+    "rightLabel": "DESDE CUENCA, CON CARIÑO",
+    "rightTitle": "Un pequeño gesto. Mucho por sentir.",
+    "rightBody": "Flores preservadas, cúpulas de cristal y detalles a tu manera.",
+    "rightAction": "Conoce las opciones",
+    "bottomLabel": "01 / DESCUBRE",
+    "bottomTitle": "Cada detalle cuenta una historia.",
+    "bottomBody": "Elige lo que quieres expresar. Las opciones y la disponibilidad las conversamos contigo."
   },
   "shopping": {
     "id": "colecciones",
     "eyebrow": "ELIGE CÓMO DECIRLO",
-    "title": "Un pequeño gesto.",
-    "italic": "Mucho por sentir.",
-    "body": "Flores preservadas y detalles que puedes hacer tuyos. Conversemos sobre lo que tienes en mente.",
-    "label": "Consultar opciones",
-    "imageNote": "Fotografía ilustrativa. Consulta los diseños y la disponibilidad actuales.",
+    "title": "Un detalle para cada",
+    "italic": "forma de sentir.",
+    "body": "Explora nuestra propuesta y cuéntanos lo que imaginas. Los diseños disponibles se confirman por WhatsApp.",
+    "label": "Explorar opciones",
+    "imageNote": "Fotografías de inspiración, no productos del catálogo. Consulta diseños, precios y disponibilidad actuales.",
     "cards": [
       {
         "number": "01",
         "title": "Rosas preservadas",
         "description": "La belleza de una rosa, en una forma distinta de regalar.",
         "filter": "Preservadas",
-        "image": "/media/rose-detail.webp",
-        "alt": "Detalle ilustrativo de pétalos de rosas rosadas"
+        "image": "/media/pink-bouquet.webp",
+        "alt": "Fotografía ilustrativa de un ramo de rosas rosadas"
       },
       {
         "number": "02",
         "title": "Cúpulas de cristal",
         "description": "Un detalle que enmarca lo que quieres expresar. Consulta las opciones.",
         "filter": "Cúpulas",
-        "image": null,
-        "alt": ""
+        "image": "/media/glass-dome.webp",
+        "alt": "Fotografía ilustrativa de rosas blancas bajo una cúpula de cristal"
       },
       {
         "number": "03",
         "title": "A tu manera",
         "description": "Cuéntanos a quién quieres sorprender y personaliza tu detalle.",
         "filter": "Personalizados",
-        "image": null,
-        "alt": ""
+        "image": "/media/rose-arrangement.webp",
+        "alt": "Fotografía ilustrativa de rosas con pétalos blancos y bordes rosados"
       }
     ],
     "filters": [
@@ -89,29 +96,34 @@
   "delivery": {
     "id": "entregas",
     "eyebrow": "CERCA DE TI",
-    "title": "De Cuenca,",
-    "italic": "para alguien especial.",
-    "body": "Encuéntranos en el Centro Comercial El Vergel. También puedes consultar las opciones de entrega en Cuenca y los envíos disponibles.",
+    "title": "Nos encuentras en Cuenca.",
+    "italic": "Llegamos a tu historia.",
+    "body": "Visítanos en el Centro Comercial El Vergel o consulta las opciones de entrega en Cuenca y los envíos disponibles.",
     "address": "Alfonso Cordero 2-66 y Manuel J. Calle · Cuenca",
     "cta": "Ver ubicación",
     "note": "Confirma cobertura, costo y fecha de entrega al consultar.",
     "link": "https://www.google.com/maps/search/?api=1&query=Rosas+Eternas+Cuenca&query_place_id=ChIJjyibJsgjzZERPOHIsJQrvcY",
     "monogram": "RE",
-    "bottom": "CENTRO COMERCIAL EL VERGEL"
+    "bottom": "CENTRO COMERCIAL EL VERGEL",
+    "image": "/media/rose-arrangement.webp",
+    "alt": "Detalle ilustrativo de pétalos y hojas de rosas",
+    "imageNote": "Imagen de inspiración floral",
+    "city": "CUENCA / ECUADOR",
+    "intro": "02 / CONECTA"
   },
   "proof": {
     "eyebrow": "PALABRAS QUE NOS ACOMPAÑAN",
     "rating": "4,9",
     "scale": "/ 5",
-    "body": "Los detalles importan. La atención, también.",
+    "body": "Los detalles se recuerdan. La atención también.",
     "source": "93 reseñas en Google Maps · Consulta del 3 dic. 2026",
     "cta": "Leer las reseñas"
   },
   "faq": {
     "id": "preguntas",
     "eyebrow": "ANTES DE ELEGIR",
-    "title": "Hablemos de",
-    "italic": "tu próximo detalle.",
+    "title": "Antes de elegir,",
+    "italic": "conversemos.",
     "items": [
       {
         "q": "¿Qué puedo encontrar en Rosas Eternas?",
@@ -134,20 +146,21 @@
   "contact": {
     "id": "contacto",
     "eyebrow": "LO QUE SIENTES, EN UN DETALLE",
-    "title": "¿A quién quieres",
-    "italic": "sorprender?",
-    "body": "Cuéntanos tu idea. Te ayudamos a explorar las opciones.",
+    "title": "Dilo con un detalle.",
+    "italic": "Hazlo a tu manera.",
+    "body": "Cuéntanos a quién quieres sorprender. Consulta las opciones y los detalles de tu pedido.",
     "cta": "Conversemos por WhatsApp",
     "email": "veroboj@gmail.com",
     "phone": "+593 98 784 8674",
     "whatsapp": "https://wa.me/593987848674",
     "instagram": "https://www.instagram.com/rosaseternascuenca/",
     "instagramLabel": "Instagram",
-    "emailLabel": "Escríbenos por correo"
+    "emailLabel": "Escríbenos por correo",
+    "intro": "03 / CREA TU MOMENTO"
   },
   "footer": {
     "line": "Flores preservadas & detalles personalizados",
-    "credit": "Imágenes ilustrativas: Joanna Kosinska / Unsplash. No representan el catálogo real.",
+    "credit": "Imágenes ilustrativas: Irene Ästhetik / Pexels y Cansu Hangül / Unsplash. Recorte fotográfico preparado con IA; no representan productos reales del catálogo.",
     "copyright": "Rosas Eternas Cuenca",
     "preview": "Propuesta independiente de diseño · Sin compra ni pago en línea."
   }

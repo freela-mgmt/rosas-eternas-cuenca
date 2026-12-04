@@ -1,11 +1,27 @@
-# Visual direction
+# Binding visual direction — layered botanical redesign
 
-Query executed: `python3 .github/skills/ui-ux-pro-max/scripts/search.py "florist preserved roses boutique catalog" --design-system -f markdown`.
+Reference reused: dribbble-24947930-flower-shop; snapshot in art-direction.json.
+Command: `python3 .github/skills/ui-ux-pro-max/scripts/search.py 'florist preserved flowers layered composition' --design-system -f markdown`.
+Raw response: ui-ux-pro-max-output.md. All defined visual selections are adopted, not aesthetically reselected.
 
-The response matched florals through organic biophilic colors and editorial typography, but its funnel and SaaS-oriented Calistoga/Inter pairing were not a suitable verified florist system. Treat that portion as general fallback, not an exact niche match. Accepted nature-led photography, legibility, responsive media and direct action. Rejected multicolor conversion funnel, exaggerated rounded panels and bright green/pink palette: they compete with the chosen floricultura/v2 composition.
+| Field | Tool selection | Implementation | Status |
+| --- | --- | --- | --- |
+| Style | Organic Biophilic; nature, organic rounded forms, natural shadows | Organic framing, real rose photographs/cutout, rounded panels and natural shadow token | adopted |
+| Primary | #15803D; on-primary #FFFFFF | exact theme tokens | adopted |
+| Secondary | #22C55E; on-secondary #0F172A | exact theme tokens | adopted |
+| Accent/CTA | #EC4899; on-accent #000000 | exact theme tokens | adopted |
+| Background/foreground | #F0FDF4 / #14532D | exact tokens; foreground-colored inverse hero with light text | adopted |
+| Card / foreground | #FFFFFF / #14532D | exact theme tokens | adopted |
+| Muted / foreground | #E8F0F1 / #475569 | exact theme tokens | adopted |
+| Border/ring | #BBF7D0 / #15803D | exact tokens with inverse focus on dark surfaces | adopted |
+| Heading font | Inter | Local Inter400–800; Inter headings | adopted |
+| Body font | Playfair Display | Local Playfair Display400/500 plus italic400 | adopted |
+| Radius |16–24px and organic variations |24px panel token; organic frame/portrait arch from explicit reference | adopted |
+| Conversion pattern | Three-step funnel, progressive disclosure, CTAs | Discover offer → location/decision information → direct contact; preserve existing recipe sections | adopted |
+| Step colors red/orange/green | Qualitative problem/solution marketing example without matching role tokens | Do not invent a customer problem or add unrelated colors. Use the returned exact palette/CTA roles and real content in existing flow | required_exception: explicit content/composition requirements |
+| Flowing SVG shapes | Organic decorative forms | CSS frame/background forms only; photographic assets for flowers | required_exception: user's no coded SVG imagery rule |
+| Motion values | Hover150–300ms; reduced motion; no exact entrance sequence |240ms pointer hover,100/160ms pointer press; finite650ms photographic hero reveal and360ms decorative letter entries | ai_completion for unspecified entrance sequence |
 
-Proposed identity, not claimed existing branding: paper background, dark wine primary, blush accents, Georgia editorial headings and system sans. Local system fonts avoid third-party requests. Split hero establishes the message immediately; photography is illustrative. The rose illustration is a decorative motif, not the client's original logo or an actual product.
+Photographic composition comes from the explicitly selected saved reference; its original green/lime colors and font appearance do not override the tool palette or fonts. No existing-client logo or product images are invented. Body/font selections are intentionally retained even though the prior site used Georgia/Arial. No store checkout or backend is added.
 
-Tokens live in packages/config-tailwind. All site copy is es-EC JSON. No price claims, product inventory, invented history or hidden demo checkout.
-
-Retry executed: `florist flower shop gift catalog --design-system -f markdown`. Same generic funnel/SaaS typography result; no verified florist-specific system found. Consolidated proposed direction above remains the documented fallback.
+Local font weights, exact spacing and focal crop are implementation details completed where the tool did not specify them. UI/UX Pro Max supports light/dark for this style; inverse dark hero uses its existing foreground token, with its background/white tokens for text. No unrecorded palette choice.

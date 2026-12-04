@@ -1,9 +1,13 @@
-# Animation opportunities — first composition
+# Motion opportunities — layered composition
 
-Read-only design assessment using find-animation-opportunities after the first layout was implemented.
+Applied find-animation-opportunities to the first composition, after implementation of its static layout.
 
-- Accept finite delivery emblem entrance: explanation of the transition into location content, opacity/8px for240ms, once. No stagger on the address itself.
-- Accept restrained pointer image hover and pointer press feedback: interaction confirmation, not a product carousel.
-- Reject animated category filtering, FAQ height tween, review counter, constant spinning flower and hero word stagger. These delay reading or repeat without purpose.
+| Surface | Proposal | Decision |
+| --- | --- | --- |
+| Primary cutout and decorative letter planes | Finite entry to explain photographic foreground and type depth | Accept, rare first view;650/360ms marketing sequence; text/CTA never delayed |
+| Lower location/contact media | One240ms opacity/8px reveal | Accept; only once, not on repeated scroll |
+| Category cards | Fine-pointer1.02 image scale240ms | Accept as feedback; no touch/reduced-motion hover |
+| Filters, FAQ and real rating | Keep content immediately readable | Reject additional animation |
+| Decorative flowers continuously floating | Adds movement without explaining the photo composition | Reject; static reference provides no evidence for loops |
 
-Use animate for the two accepted effects. No additional library is justified.
+Next: animate/choreograph implement the accepted finite sequence. No library or 3D scene is required. UI/UX Pro Max exact color/type definitions remain binding.

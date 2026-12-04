@@ -1,13 +1,14 @@
-# Motion plan
+# Motion plan — Botânica em camadas
 
-Applied Emil design engineering and ask-emil routing: native interactions, finite first-visit image reveal, CSS pointer feedback; animate skill for implementation. No motion dependency needed.
+Applied emil-design-eng and ask-emil; animate/choreograph guide implementation. UI/UX Pro Max defines organic visual treatment and150–300ms hover; it does not specify a hero timeline. The reference is static and does not establish video or 3D. The primary depth comes from actual layered photographs and type, visible even without movement.
 
-| Surface | Purpose | Trigger / frequency | Properties / timing | Mobile / reduced motion |
-| --- | --- | --- | --- | --- |
-| Hero | Immediate comprehension | Initial visit | Text and CTA static, no delayed entrance | Same |
-| Category images | Feedback / continuity | Fine-pointer hover | Transform scale up to 1.02, 240ms strong ease-out | Static on touch and reduced motion |
-| Buttons | Feedback | Pointer/touch press | Scale .97 in 100ms, release160ms, cubic-bezier(.23,1,.32,1) | No keyboard scale; no motion in reduced mode |
-| Delivery emblem | Prevent abrupt visual change | One intersection per mount | 8px/opacity,240ms strong ease-out; content never hidden until JS | Omitted with reduced motion |
-| Filters / FAQ / rating / contact | Immediate access to functional information | Repeated | Instant filter and native details, static numbers | Identical; no autoplay or counters |
+| Surface | Purpose / frequency | Behavior | Reduced motion / mobile |
+| --- | --- | --- | --- |
+| Hero cutout | Rare first-visit explanation of foreground layer | Finite650ms opacity,24px translate, -5deg rotation and .97→1 scale; strong ease-out | No entrance movement with reduced motion; same static photo on mobile |
+| Decorative letters | Rare first-visit continuity |360ms opacity/8px entry, stagger40ms; main title/CTA never delayed | Static with reduced motion; responsive positions |
+| Lower media groups | Prevent abrupt visual change on first intersection | Existing240ms opacity/8px reveal, once per mount | Off in reduced motion, no repeated loops |
+| Image hover | Feedback | Fine-pointer only1.02 scale in240ms | No hover effect on touch/reduced motion |
+| Pointer press | Feedback | .97 scale100ms, release160ms, no focus-visible movement | Reduced-motion static |
+| Filters / FAQ / rating | Functional reading | Instant filters/native details/static rating | Identical |
 
-Only the image container reveals; text remains readable. No loops, video autoplay, scroll hijacking, smooth scrolling, parallax or animated prices. Source recipe motion is adapted to available content and accessibility.
+No autoplay, video, 3D simulation, infinite bobbing, moving prices or scroll hijacking. Selected reference does not require video; therefore no video is substituted or omitted. All content visible in SSR. Stagger only decorative art, not keyboard-triggered UI.

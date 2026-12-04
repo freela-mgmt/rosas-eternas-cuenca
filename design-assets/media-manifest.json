@@ -1,28 +1,81 @@
 {
-  "source_url": "https://unsplash.com/photos/selective-focus-photo-two-pink-roses-BMuM1BoMG2s",
-  "download_url": "https://images.unsplash.com/photo-1517209666778-f9c85dcf35b1?w=1800&q=90&fit=max",
-  "author": "Joanna Kosinska",
-  "license": "Unsplash License",
-  "license_url": "https://unsplash.com/license",
-  "retrieved_on": "2026-12-03",
-  "rights_status": "known-permitted",
-  "usage": "Illustrative rose photography, not client product imagery",
+  "schema_version": 2,
   "assets": [
     {
-      "path": "apps/web/public/media/roses.webp",
-      "sha256": "c1fcd68c967b59738d645649005f432acaa65cf41b64f84554de23787466c52d",
+      "id": "pink-bouquet",
+      "local_path": "apps/web/public/media/pink-bouquet.webp",
+      "source_url": "https://www.pexels.com/photo/beautiful-bouquet-of-pink-roses-on-white-background-38991473/",
+      "author": "Irene Ästhetik",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "downloaded_on": "2026-12-04",
+      "sha256": "1b6e4d48d1c3dbfcf57d29257e405a5b17d052983d3507ad516abdb71c042c49",
       "dimensions": [
-        1400,
-        935
-      ]
+        1000,
+        1500
+      ],
+      "bytes": 62846,
+      "use": "Illustrative only; not actual inventory",
+      "preparation": "Resize and WebP encoding only"
     },
     {
-      "path": "apps/web/public/media/rose-detail.webp",
-      "sha256": "2652bc73496377bc1f59da255fbe1a0277e748ce6ae753d97ae79846245ec515",
+      "id": "rose-arrangement",
+      "local_path": "apps/web/public/media/rose-arrangement.webp",
+      "source_url": "https://www.pexels.com/photo/elegant-pink-and-white-roses-bouquet-photograph-34701051/",
+      "author": "Irene Ästhetik",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "downloaded_on": "2026-12-04",
+      "sha256": "6b216b26dd5cf9c2769f026edb42a308dbf3819d531e0e9bb510548ac583e2b2",
       "dimensions": [
-        800,
-        534
-      ]
+        1000,
+        1333
+      ],
+      "bytes": 85118,
+      "use": "Illustrative only; not actual inventory",
+      "preparation": "Resize and WebP encoding only"
+    },
+    {
+      "id": "glass-dome",
+      "local_path": "apps/web/public/media/glass-dome.webp",
+      "source_url": "https://unsplash.com/photos/white-roses-under-a-glass-dome-with-greenery-SSpTK_7Wdzc",
+      "author": "Cansu Hangül",
+      "license_url": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "downloaded_on": "2026-12-04",
+      "sha256": "ae3ac326d50d698d55f9e43403d89a36b56b674d174450cd37a0758df4a3d57e",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "bytes": 75120,
+      "use": "Illustrative only; not actual inventory",
+      "preparation": "Resize and WebP encoding only"
+    },
+    {
+      "id": "bouquet-cutout",
+      "local_path": "apps/web/public/media/bouquet-cutout.webp",
+      "source_url": "https://www.pexels.com/photo/beautiful-bouquet-of-pink-roses-on-white-background-38991473/",
+      "author": "Irene Ästhetik; background preparation with built-in imagegen",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "downloaded_on": "2026-12-04",
+      "sha256": "f36c7682a75a8337e643d5d45a79af15a2899f11346c50f97dba81e54b0bacf3",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "bytes": 224038,
+      "use": "Illustrative only; not actual inventory",
+      "preparation": "Background removal and rotation from licensed stock; AI-assisted illustrative photo cutout, not actual store inventory."
     }
-  ]
+  ],
+  "reference_image_use": "Composition reference only, never republished as site photography.",
+  "source_limitations": [
+    "Initial direct Pexels CDN transform returned403; published download links worked.",
+    "A first glass-dome search returned premium galleries; a second search found a free Unsplash photo, with license verified."
+  ],
+  "imagegen_prompt": "Use case: background-extraction. Remove pale background from licensed pink rose bouquet photograph, rotate180 degrees so blooms are up, preserve photographic flowers, crop snug portrait and output actual alpha transparency. No invented vase/text or drawings.",
+  "imagegen_mode": "built-in tool; background extraction only",
+  "source_originals_location": "Research assets outside public repository; Codex generated original retained."
 }
