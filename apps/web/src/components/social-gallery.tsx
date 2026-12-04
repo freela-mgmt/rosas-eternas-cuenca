@@ -9,7 +9,7 @@ export function SocialGallery({data, basePath}: {data: SiteContent['gallery']; b
     </div>
     <MediaRail id="photo-rail" title={data.title} labels={data.labels} itemClassName="basis-[84%] sm:basis-[46%] lg:basis-[31%]" items={data.items.map(item =>
       <figure key={item.image} className="overflow-hidden rounded-panel bg-card">
-        <img src={basePath + item.image} srcSet={`${basePath + item.smallImage} 480w, ${basePath + item.image} 960w`} sizes="(max-width: 639px) 80vw, (max-width: 1023px) 43vw, 30vw" width={item.width} height={item.height} alt={item.alt} loading="lazy" className="aspect-square w-full object-contain"/>
+        <img src={basePath + item.image} srcSet={`${basePath + item.smallImage} 480w, ${basePath + item.image} ${item.width}w`} sizes="(max-width: 639px) 80vw, (max-width: 1023px) 43vw, 30vw" width={item.width} height={item.height} alt={item.alt} loading="lazy" className="aspect-square w-full object-contain"/>
         <figcaption className="px-5 py-6"><p className="font-display text-lg font-semibold leading-6">{item.title}</p><a href={item.source} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center gap-3 font-sans text-xs text-foreground underline underline-offset-4">{data.sourceLabel}<Arrow diagonal/></a></figcaption>
       </figure>
     )}/>
