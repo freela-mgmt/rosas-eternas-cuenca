@@ -6,6 +6,7 @@ Implementation changes are present in the working tree.
 
 ## Commit history
 
+- Match responsive image descriptors to source dimensions (532b63a)
 - Keep raw Instagram post text in local research (bbee645)
 - Keep the original hero photograph visible on mobile (081317e)
 - Use original Instagram photos and browsable video galleries (8a5a71e)

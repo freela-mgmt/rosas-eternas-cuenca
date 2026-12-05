@@ -1117,8 +1117,26 @@
       "processing": "Responsive resize/WebP only; original photographic content preserved.",
       "description": "Original business Instagram poster from DgX9OIMAqjE",
       "suggested_use": "Original media gallery or contextual business photography"
+    },
+    {
+      "id": "bouquet-cutout",
+      "local_path": "apps/web/public/media/bouquet-cutout.webp",
+      "source_url": "https://www.pexels.com/photo/beautiful-bouquet-of-pink-roses-on-white-background-38991473/",
+      "author": "Irene Ästhetik; background preparation with built-in imagegen",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "downloaded_on": "2026-12-04",
+      "sha256": "f36c7682a75a8337e643d5d45a79af15a2899f11346c50f97dba81e54b0bacf3",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "bytes": 224038,
+      "use": "User-requested restoration in the hero only on 2026-12-05; illustrative, not actual store inventory.",
+      "preparation": "Background removal and rotation from licensed stock; AI-assisted illustrative photo cutout, not actual store inventory."
     }
   ],
-  "historical_stock_note": "The previous licensed stock files remain in project history/research but no current CMS/page image references use them.",
-  "source_text_location": "Original post text remains in local research; public manifest contains only provenance and technical metadata."
+  "historical_stock_note": "The previously approved bouquet cutout is active in the hero only, restored by explicit user request on 2026-12-05. Other stock files are historical; all other current photographs remain actual Instagram/catalogue media.",
+  "source_text_location": "Original post text remains in local research; public manifest contains only provenance and technical metadata.",
+  "commercial_catalogue_manifest": "whatsapp-catalogue-media-manifest.json"
 }

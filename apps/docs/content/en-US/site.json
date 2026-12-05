@@ -2,32 +2,36 @@
   "title": "Rosas Eternas Cuenca — project documentation",
   "sections": [
     {
-      "title": "Original Instagram media — December 4, 2026",
-      "body": "T0 rebuild using floricultura/v2 and Botânica em camadas. Downloaded/decoded 24 original posted images, five real MP4 Reels and five separate posters after inspecting 36 posts on three structured Firecrawl pages. Hero, categories and delivery now use actual brand photos. Ten-photo and five-video rails use native scroll/snap, 48px controls and immediate keyboard navigation. Videos are labelled 15-second silent visual excerpts with descriptions and full original links. No autoplay; pause offscreen and pause competing players. Local sources retain full originals. Provenance: design-assets/instagram-media-manifest.json. [TBD - license]: social-media republication rights were not independently established; independent preview attribution and owner-authorization notice are displayed."
+      "title": "WhatsApp catalogue and restored hero — December 5, 2026",
+      "body": "T0 update retaining floricultura/v2, Botânica em camadas and the binding UI/UX Pro Max palette/fonts. The user-selected photographic bouquet cutout is restored only in the hero. Existing actual Instagram photographs elsewhere, including the contact section, remain in place. The complete product catalogue contains 139 canonical product IDs across 17 product collections, with individual static pages, complete galleries, factual descriptions and published USD prices. Three non-product payment instruction cards are represented through payment methods and WhatsApp directions; account identifiers and QR images are not published."
     },
     {
-      "title": "Layered botanical redesign — December4,2026",
-      "body": "Historical first botanical version used licensed stock and an image cutout. The original-media refresh replaces those page references with actual brand photographs, preserving the binding green/pink palette, Inter headings, Playfair Display body and saved composition."
+      "title": "Catalogue collection integrity",
+      "body": "Authenticated, read-only WhatsApp Web collection dated December 5, 2026. The full list was exhausted and 139 unique product IDs were reconciled with the 142 total entries. An additional settled-gallery pass was necessary because WhatsApp initially rendered list thumbnails before populating complete product galleries. All product galleries were reopened and their original images decoded, hashed and downloaded. Full source text remains in local research; the public CMS uses factual rewrites preserving published sizes, options, amounts and conditions. Source links and media processing are recorded in design-assets/whatsapp-catalogue-media-manifest.json. No conversations were read, messages sent, cart used or business catalogue changed. Complete collection views were also checked beyond cached three-item previews. Final coverage: 453 product image occurrences, 441 distinct original images and 101 collection memberships. One duplicate-name collection entry was resolved by its canonical product ID."
     },
     {
-      "title": "Scope and usage",
-      "body": "T0 static preview, Spanish locale. Recipe floricultura/v2. Public WhatsApp, email, Instagram and Maps links. No cart, checkout, backend, forms or payment collection."
+      "title": "Exploring products",
+      "body": "The home page previews six products and links to /catalogo/. The catalogue offers accent-insensitive search, source collection filters, price sorting and groups of 12 products with a load-more control. Every product has an exported /catalogo/<slug>/ page, its published photographs, full factual description and a real WhatsApp inquiry link. Product image selection is immediate and uses labelled, pressed-state thumbnail buttons. Images use responsive local WebP variants without cropping the product."
     },
     {
-      "title": "Catalog and content",
-      "body": "Build-time CMS JSON via ContentFactory/JsonCmsAdapter. Original photos/captions ground the categories and galleries. Full WhatsApp catalogue publication is required; public landing redirects to login and authenticated access is pending. No prices or complete import are claimed. Current gallery is a selection of Instagram posts."
+      "title": "Prices, payment and availability",
+      "body": "This is a dated snapshot, not live catalogue synchronization or an inventory system. USD values come from explicit source price fields. Previous prices appear only when struck through at the source. Six products have no explicit structured price; four retain numeric-only description values without guessing their currency and all six offer price consultation. Published add-on amounts stay separate from base prices. Availability, personalization, delivery, warranty conditions and final price are confirmed directly with the business. Bank transfer, DeUna and JepFast are mentioned; payment details are requested on WhatsApp. There is no cart, checkout, order submission, form, payment collection or backend."
     },
     {
-      "title": "Configuration and ports",
-      "body": "ConfigManager: JSON or env selected by CONFIG_PROVIDER. Shift keys: infra.config.provider and infra.cms.provider=json; infra.cms.json.locale=es-EC. Web basePath=/rosas-eternas-cuenca; docs basePath=/rosas-eternas-cuenca/docs. Unknown keys fail the build. No runtime APIs."
+      "title": "Original Instagram media retained",
+      "body": "The December 4 collection inspected 36 posts across three Firecrawl pages and downloaded/decoded 24 posted images, five full MP4 videos and five separate posters. The site retains its ten-photo rail, five labelled 15-second silent video excerpts, post descriptions and links to the full original posts. Native user-started playback pauses competing and offscreen players. The hero now uses the explicitly requested licensed illustrative bouquet; all other current photographs remain the business's actual Instagram/catalogue media. Brand media rights remain [TBD - license] with source attribution and an owner-authorization notice in the independent preview."
+    },
+    {
+      "title": "Content and configuration",
+      "body": "Build-time CMS JSON: apps/web/content/es-EC/site.json and catalogue.json. Existing ContentFactory/JsonCmsAdapter validate product IDs, slugs, collection references, image metadata and price values. Configuration is resolved by ConfigManager with CONFIG_PROVIDER=json|env. Shift keys: infra.config.provider, infra.cms.provider=json and infra.cms.json.locale=es-EC. Unsupported choices fail fast. Web basePath=/rosas-eternas-cuenca; docs basePath=/rosas-eternas-cuenca/docs. Product routes and sitemap are generated statically. No runtime API is needed."
     },
     {
       "title": "Motion and accessibility",
-      "body": "Native FAQ, instant category filters with live result status, visible focus, reduced motion, finite 240ms decorative image reveal, pointer-only press feedback. All content is present in the static HTML."
+      "body": "Retained hero settle: 650ms transform only with opacity 1 from first paint. Existing image hover: 240ms at 1.02 scale on fine pointers. Shared PressButton provides 100ms pointer press and 160ms release. Keyboard, search, sorting, filtering and image selection remain immediate. Native FAQ and Instagram rails stay accessible, with reduced-motion handling and user-controlled playback. No autoplay, route animation, moving prices or new motion dependency is added. The saved motion plan and review cover the extension."
     },
     {
-      "title": "Verification and release",
-      "body": "Build web/docs and review mobile, desktop, filter, FAQ, links and reduced motion. Lighthouse compared with saved Nextar baseline. Automated tests, lint, coverage and Storybook disabled. GitHub Pages noindex preview under freela-mgmt; no Firebase deployment."
+      "title": "Verification and publication",
+      "body": "Default verification includes web/docs static export, image integrity and export reconciliation, direct responsive/functionality/motion browser inspection and Lighthouse mobile comparison. Tests, lint, coverage and Storybook remain disabled. The existing noindex preview and public repository stay under freela-mgmt; no Firebase deployment occurs. Raw research and authenticated state are excluded from the public repository. This update sends no business messages."
     }
   ]
 }

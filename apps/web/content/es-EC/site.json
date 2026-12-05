@@ -8,6 +8,10 @@
   "preview": "Propuesta de sitio · Vista previa independiente",
   "nav": [
     {
+      "label": "Catálogo",
+      "href": "#catalogo"
+    },
+    {
       "label": "Las flores",
       "href": "#colecciones"
     },
@@ -37,9 +41,9 @@
     "cta": "Encuentra tu detalle",
     "secondary": "Descubre las creaciones",
     "foot": "Para regalar. Para recordar. Para ti.",
-    "image": "/media/instagram/Dfk-U-Hm52V-2-960.webp",
-    "alt": "Rosa roja preservada dentro de una cúpula de cristal, fotografiada por Rosas Eternas Cuenca",
-    "caption": "Rosa preservada en cúpula · Foto de @rosaseternascuenca",
+    "image": "/media/bouquet-cutout.webp",
+    "alt": "Recorte ilustrativo de un ramo de rosas rosadas",
+    "caption": "Fotografía ilustrativa · no representa el catálogo real",
     "stamp": [
       "FLORES",
       "& EMOCIONES"
@@ -160,11 +164,12 @@
     "instagram": "https://www.instagram.com/rosaseternascuenca/",
     "instagramLabel": "Instagram",
     "emailLabel": "Escríbenos por correo",
-    "intro": "EL PRÓXIMO DETALLE EMPIEZA CONTIGO"
+    "intro": "EL PRÓXIMO DETALLE EMPIEZA CONTIGO",
+    "image": "/media/instagram/Dfk-U-Hm52V-2-960.webp"
   },
   "footer": {
     "line": "Flores preservadas & detalles personalizados",
-    "credit": "Fotografías y fragmentos visuales: @rosaseternascuenca, con enlace a las publicaciones originales. Uso en esta propuesta independiente sujeto a autorización de la marca.",
+    "credit": "Fotografías y videos: @rosaseternascuenca y catálogo de Rosas Eternas Cuenca. Uso en esta propuesta sujeto a autorización de la marca. Fotografía ilustrativa de la hero: Irene Ästhetik / Pexels, con fondo retirado.",
     "copyright": "Rosas Eternas Cuenca",
     "preview": "Propuesta independiente de diseño · Sin compra ni pago en línea."
   },
