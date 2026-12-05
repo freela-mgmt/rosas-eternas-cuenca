@@ -27,7 +27,7 @@
     },
     {
       "title": "Motion and accessibility",
-      "body": "Retained hero settle: 650ms transform only with opacity 1 from first paint. Existing image hover: 240ms at 1.02 scale on fine pointers. Shared PressButton provides 100ms pointer press and 160ms release. Keyboard, search, sorting, filtering and image selection remain immediate. Native FAQ and Instagram rails stay accessible, with reduced-motion handling and user-controlled playback. No autoplay, route animation, moving prices or new motion dependency is added. The saved motion plan and review cover the extension."
+      "body": "Retained hero settle: 650ms transform only with opacity 1 from first paint. Existing image hover: 240ms at 1.02 scale on fine pointers. Shared PressButton provides 100ms pointer press and 160ms release. Keyboard, search, sorting, filtering and image selection remain immediate. Native FAQ and Instagram rails stay accessible, with reduced-motion handling and user-controlled playback. No autoplay, route animation, moving prices or new motion dependency is added. The saved motion plan and review cover the extension. The product list has a named level-two heading before its level-three product titles; the published Lighthouse heading-order finding was corrected without changing the visual layout."
     },
     {
       "title": "Verification and publication",
